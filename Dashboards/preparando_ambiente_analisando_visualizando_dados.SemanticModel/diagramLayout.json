@@ -1,0 +1,142 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1088.7876781883856,
+            "y": 205.12114720674566
+          },
+          "nodeIndex": "_Medidas",
+          "nodeLineageTag": "9a685908-f46a-464d-b2bf-5b399488960f",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 977.91511965617474,
+            "y": 15.140019365978365
+          },
+          "nodeIndex": "Fatores",
+          "nodeLineageTag": "3bd9afc2-7d41-42b9-9d84-93a7bdde37c5",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 303.05987919039029,
+            "y": 169.28336791683375
+          },
+          "nodeIndex": "dProdutosFinais",
+          "nodeLineageTag": "c84d250c-3e25-4e42-9941-9a5ecdc31d24",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 6,
+          "expandedHeight": 272
+        },
+        {
+          "location": {
+            "x": 686.13948938134627,
+            "y": 182.19143265620824
+          },
+          "nodeIndex": "fPedidos",
+          "nodeLineageTag": "17cd1502-711e-4f48-855a-332a0be16b68",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 8,
+          "expandedHeight": 300
+        },
+        {
+          "location": {
+            "x": 233.4456663320845,
+            "y": 446.67570461880831
+          },
+          "nodeIndex": "dCategoriasProdutos",
+          "nodeLineageTag": "307e8d49-28cf-4751-b6fd-5f4711bcc209",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1054.7790440918459,
+            "y": 472.04610282001016
+          },
+          "nodeIndex": "dMetaMensal",
+          "nodeLineageTag": "aedaaba8-02a7-4eb9-ad8b-1caccd2b5cfa",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 683.26875086507619,
+            "y": 468.16643150277332
+          },
+          "nodeIndex": "Calendario",
+          "nodeLineageTag": "29499471-0aba-4075-b6a4-a5c8b6e36b8b",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 2.2423387282811973,
+            "y": 96.402469118163381
+          },
+          "nodeIndex": "dMarcas",
+          "nodeLineageTag": "55a6f41d-f2c1-46c6-822e-37d341173da0",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 2,
+          "expandedHeight": 152
+        },
+        {
+          "location": {
+            "x": 1370.5453394601045,
+            "y": 257.49971484900868
+          },
+          "nodeIndex": "Comparação categorias",
+          "nodeLineageTag": "5bb5fa34-7479-4f52-aa57-9c7112e3ab60",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 89.19259052056934,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}

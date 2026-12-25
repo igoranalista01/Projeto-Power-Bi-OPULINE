@@ -1,0 +1,49 @@
+table 'Comparação categorias'
+	lineageTag: 5bb5fa34-7479-4f52-aa57-9c7112e3ab60
+
+	column 'Comparação categorias'
+		lineageTag: 032a672f-18b0-4ec7-ba35-e5e4bd550c25
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Comparação categorias Pedido'
+
+		relatedColumnDetails
+			groupByColumn: 'Comparação categorias Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Comparação categorias Campos'
+		isHidden
+		lineageTag: cede18fc-48c6-4a18-b5bc-5a75a34c4d49
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Comparação categorias Pedido'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Comparação categorias Pedido'
+		isHidden
+		formatString: 0
+		lineageTag: ce53b196-5cac-4419-9a78-2bbe07c82c1c
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Comparação categorias' = calculated
+		mode: import
+		source =
+				{
+				    ("Origem", NAMEOF('dMarcas'[Origem]), 0),
+				    ("Marca", NAMEOF('dMarcas'[Marca]), 1),
+				    ("Categoria", NAMEOF('dProdutosFinais'[Categoria]), 2)
+				}
+
+	annotation PBI_Id = 8a72ed9686a24446b4d31a16f98878bc
+

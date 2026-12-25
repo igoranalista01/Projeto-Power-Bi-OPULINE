@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "preparando_ambiente_analisando_visualizando_dados"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "88be75d5-d211-463d-8724-a051e19f0d1f"
+  }
+}

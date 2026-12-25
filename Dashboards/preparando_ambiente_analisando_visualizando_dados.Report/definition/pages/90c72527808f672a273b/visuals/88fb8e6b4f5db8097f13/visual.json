@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "88fb8e6b4f5db8097f13",
+  "position": {
+    "x": 72.709359605911331,
+    "y": 83.349753694581281,
+    "z": 2000,
+    "height": 122.36453201970444,
+    "width": 624.23645320197045,
+    "tabOrder": 3000
+  },
+  "visualGroup": {
+    "displayName": "Grupo de Cartões",
+    "groupMode": "ScaleMode"
+  }
+}

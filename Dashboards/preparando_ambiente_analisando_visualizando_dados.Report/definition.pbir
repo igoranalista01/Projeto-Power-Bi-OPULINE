@@ -1,0 +1,8 @@
+{
+  "version": "4.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../preparando_ambiente_analisando_visualizando_dados.SemanticModel"
+    }
+  }
+}
